@@ -138,6 +138,40 @@
       </div>
 
       <section class="update-list" aria-label="날짜별 업데이트">
+        <article class="update" data-product="codex">
+          <header class="update-header"><time datetime="2026-11-24">2026-11-24</time><div class="badges"><span class="priority feature">CLI 업데이트</span><span class="tag codex">Codex</span></div></header>
+          <div class="update-body"><h2>Codex CLI 0.172.0: 대화 이동과 명령 입력 개선</h2><dl class="details">
+            <div><dt>발표일</dt><dd>2026-11-24</dd></div><div><dt>버전</dt><dd><code>npm install -g @openai/codex@0.172.0</code></dd></div>
+            <div><dt>주요 변경</dt><dd>터미널에서 검색 결과나 대화 기록의 링크를 따라 저장된 대화와 보조 에이전트를 열 수 있습니다. 슬래시 명령의 인수는 Tab으로 자동 완성할 수 있고, 선택 사항인 MCP 서버는 도구를 처음 사용할 때 시작하도록 바뀌었습니다. 연결된 앱의 도구별 승인 검토자도 설정할 수 있습니다.</dd></div>
+            <div><dt>사용자 영향</dt><dd>지난 작업을 찾아 이어 가거나 명령을 입력하기 쉬워집니다. <code>codex exec resume</code>이 저장된 작업 폴더와 샌드박스 권한을 복원하도록 수정돼, 중단한 작업을 재개할 때 설정이 달라질 위험도 줄었습니다.</dd></div>
+          </dl><p class="sources"><span>공식 출처</span><a href="https://learn.chatgpt.com/docs/changelog" target="_blank" rel="noopener noreferrer">Codex changelog</a><a href="https://github.com/openai/codex/releases/tag/rust-v0.172.0" target="_blank" rel="noopener noreferrer">GitHub Release 0.172.0</a></p><section class="user-summary" aria-label="사용자를 위한 변경 요약"><strong>한눈에 보기</strong><p>CLI에서 지난 대화로 이동하고 명령을 자동 완성할 수 있으며, 작업 재개 시 설정 복원이 개선됐습니다.</p></section></div>
+        </article>
+
+        <article class="update" data-product="chatgpt">
+          <header class="update-header"><time datetime="2026-11-23">2026-11-23</time><div class="badges"><span class="priority important">새 모델</span><span class="tag chatgpt">ChatGPT</span></div></header>
+          <div class="update-body"><h2>GPT-6.2가 ChatGPT 일반 대화에도 도입</h2><dl class="details">
+            <div><dt>발표일</dt><dd>2026-11-23</dd></div><div><dt>주요 변경</dt><dd>일상 대화에 맞게 조정된 GPT-6.2가 Chat 탭에 순차 도입됩니다. 복잡한 지시를 따르고, 첨부한 이미지를 이해하며, 웹에서 정보를 찾아 답하고 필요한 후속 질문을 제안하는 능력이 개선됐습니다. 기존 Work·Codex 모델은 이번 발표로 바뀌지 않습니다.</dd></div>
+            <div><dt>사용자 영향</dt><dd>Plus·Pro·Business·Enterprise 이용자에게 전 세계적으로 순차 제공됩니다. Enterprise에서는 관리자의 작업 공간 설정에 따라 사용 여부가 달라집니다. 일반 채팅에서 비교·조사처럼 여러 조건을 따져야 하는 질문에 더 도움을 받을 수 있습니다.</dd></div>
+          </dl><p class="sources"><span>공식 출처</span><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" target="_blank" rel="noopener noreferrer">ChatGPT 릴리스 노트</a></p><section class="user-summary" aria-label="사용자를 위한 변경 요약"><strong>한눈에 보기</strong><p>GPT-6.2가 Work·Codex에 이어 일반 ChatGPT 대화에도 순차 적용됩니다.</p></section></div>
+        </article>
+
+        <article class="update" data-product="chatgpt">
+          <header class="update-header"><time datetime="2026-11-20">2026-11-20</time><div class="badges"><span class="priority feature">Space 확대</span><span class="tag chatgpt">ChatGPT</span></div></header>
+          <div class="update-body"><h2>ChatGPT Space, 18세 이상 Plus 사용자에게 확대</h2><dl class="details">
+            <div><dt>발표일</dt><dd>2026-11-20</dd></div><div><dt>주요 변경</dt><dd>대화와 연결된 페이지·발표 자료를 만들고 함께 편집할 수 있는 Space가 Plus 사용자에게 전 세계적으로 순차 제공됩니다. 연결된 앱과 도구를 이용해 페이지나 슬라이드가 자동으로 갱신되게 설정할 수도 있습니다. 사이드바에서는 기존 Library를 대신합니다.</dd></div>
+            <div><dt>사용자 영향</dt><dd>18세 이상 Plus 사용자는 웹·데스크톱·iOS·Android에서 Space를 사용할 수 있습니다. 공유 자료를 열려면 보기 권한과 Space 접근이 가능한 Plus·Pro·Business·Enterprise 계정이 필요하며, Free 계정과 공개 링크는 지원되지 않습니다.</dd></div>
+          </dl><p class="sources"><span>공식 출처</span><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" target="_blank" rel="noopener noreferrer">ChatGPT 릴리스 노트</a></p><section class="user-summary" aria-label="사용자를 위한 변경 요약"><strong>한눈에 보기</strong><p>Plus 사용자도 Space에서 페이지와 발표 자료를 만들고 권한이 있는 사람과 협업할 수 있습니다.</p></section></div>
+        </article>
+
+        <article class="update" data-product="codex">
+          <header class="update-header"><time datetime="2026-11-20">2026-11-20</time><div class="badges"><span class="priority feature">CLI 업데이트</span><span class="tag codex">Codex</span></div></header>
+          <div class="update-body"><h2>Codex CLI 0.171.0: 터미널 작업 공간 기본 제공</h2><dl class="details">
+            <div><dt>발표일</dt><dd>2026-11-20</dd></div><div><dt>버전</dt><dd><code>npm install -g @openai/codex@0.171.0</code></dd></div>
+            <div><dt>주요 변경</dt><dd>터미널 작업 공간이 기본으로 켜져 문서 검색·이미지 미리보기·보조 에이전트 대화 기록을 본 대화 옆에서 볼 수 있습니다. GPT-6.2 Sol·Astra가 모델 목록에 추가되고 Sol이 기본 선택이 됩니다. 일반 입력창의 실행 취소·다시 실행 단축키를 설정할 수 있으며, 원격 앱 서버에서 비대화형 작업을 시작하거나 재개하는 명령도 추가됐습니다.</dd></div>
+            <div><dt>사용자 영향</dt><dd>별도 실험 설정 없이 터미널에서 자료와 보조 작업을 함께 확인할 수 있습니다. 대화 전환·재개 시 초안과 대기 중인 후속 입력이 사라지는 문제, 화면 스크롤과 입력 커서 오류도 수정됐습니다.</dd></div>
+          </dl><p class="sources"><span>공식 출처</span><a href="https://learn.chatgpt.com/docs/changelog" target="_blank" rel="noopener noreferrer">Codex changelog</a><a href="https://github.com/openai/codex/releases/tag/rust-v0.171.0" target="_blank" rel="noopener noreferrer">GitHub Release 0.171.0</a></p><section class="user-summary" aria-label="사용자를 위한 변경 요약"><strong>한눈에 보기</strong><p>Codex CLI에서 문서·이미지·보조 대화를 함께 보는 작업 공간을 기본으로 쓸 수 있습니다.</p></section></div>
+        </article>
+
         <article class="update" data-product="chatgpt">
           <header class="update-header"><time datetime="2026-11-19">2026-11-19</time><div class="badges"><span class="priority feature">모바일 화면</span><span class="tag chatgpt">ChatGPT</span></div></header>
           <div class="update-body"><h2>ChatGPT 모바일 앱의 새 탭 구성 순차 도입</h2><dl class="details">
