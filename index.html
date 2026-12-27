@@ -139,6 +139,30 @@
 
       <section class="update-list" aria-label="날짜별 업데이트">
         <article class="update" data-product="chatgpt">
+          <header class="update-header"><time datetime="2026-12-23">2026-12-23</time><div class="badges"><span class="priority feature">소리 생성</span><span class="tag chatgpt">ChatGPT</span></div></header>
+          <div class="update-body"><h2>ChatGPT·Codex 프로젝트에 효과음·배경음·음성 생성 추가</h2><dl class="details">
+            <div><dt>발표일</dt><dd>2026-12-23</dd></div><div><dt>주요 변경</dt><dd>텍스트로 원하는 소리를 설명해 영상·애니메이션·게임 등에 효과음, 주변 소리, 기악 음악, 합성 음성을 만들고 겹쳐 넣을 수 있습니다. 만든 뒤에도 크기나 재생 시점 등을 말로 조정할 수 있습니다.</dd></div>
+            <div><dt>사용자 영향</dt><dd>유료 ChatGPT 요금제의 웹·데스크톱에서 전 세계 순차 제공됩니다. ChatGPT에서는 높은 추론 수준의 Work가 필요하며 Instant에서는 사용할 수 없습니다. 사용량 한도가 적용되고 API에서는 아직 지원하지 않습니다. 현재는 텍스트 설명으로 새 소리를 만드는 기능으로, 업로드한 오디오 편집은 지원하지 않습니다.</dd></div>
+          </dl><p class="sources"><span>공식 출처</span><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" target="_blank" rel="noopener noreferrer">ChatGPT 릴리스 노트</a><a href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex" target="_blank" rel="noopener noreferrer">소리 생성 이용 안내</a></p><section class="user-summary" aria-label="사용자를 위한 변경 요약"><strong>한눈에 보기</strong><p>ChatGPT나 Codex에서 설명만으로 프로젝트에 필요한 효과음·배경음·음성을 만들 수 있습니다.</p></section></div>
+        </article>
+
+        <article class="update" data-product="codex">
+          <header class="update-header"><time datetime="2026-12-23">2026-12-23</time><div class="badges"><span class="priority feature">CLI 업데이트</span><span class="tag codex">Codex</span></div></header>
+          <div class="update-body"><h2>Codex CLI 0.180.0: 추론 설정과 장기 작업 진행 표시</h2><dl class="details">
+            <div><dt>발표일</dt><dd>2026-12-23</dd></div><div><dt>버전</dt><dd><code>npm install -g @openai/codex@0.180.0</code></dd></div><div><dt>주요 변경</dt><dd><code>codex exec</code>와 <code>codex review</code>에서 <code>--effort</code>로 추론 수준을 지정할 수 있습니다. 로컬 실행 명령에는 응답 길이와 추론 요약 설정도 추가됐습니다. 오래 걸리는 MCP 작업은 완료될 때까지 추적하고 터미널에 진행 상태를 보여 줍니다. 대상 <code>workspace-write</code> 세션은 명시한 승인 설정과 관리 정책을 존중하면서 자동 승인 검토를 기본으로 사용합니다.</dd></div>
+            <div><dt>사용자 영향</dt><dd>스크립트에서 작업의 추론 수준과 실행 방식을 조정하기 쉬워집니다. 실행 중인 작업을 기다리며 진행 상태를 확인할 수 있고, 업데이트 후 일부 작업의 승인 처리 방식이 달라질 수 있습니다. 부분적으로 불러온 대화의 내보내기 누락과 Windows 외부 편집기 입력 문제도 수정됐습니다.</dd></div>
+          </dl><p class="sources"><span>공식 출처</span><a href="https://learn.chatgpt.com/docs/changelog" target="_blank" rel="noopener noreferrer">Codex changelog</a><a href="https://github.com/openai/codex/releases/tag/rust-v0.180.0" target="_blank" rel="noopener noreferrer">GitHub Release 0.180.0</a></p><section class="user-summary" aria-label="사용자를 위한 변경 요약"><strong>한눈에 보기</strong><p>CLI에서 추론 수준을 직접 설정하고 오래 걸리는 작업의 진행 상황을 볼 수 있습니다.</p></section></div>
+        </article>
+
+        <article class="update" data-product="chatgpt">
+          <header class="update-header"><time datetime="2026-12-22">2026-12-22</time><div class="badges"><span class="priority feature">회의 기록</span><span class="tag chatgpt">ChatGPT</span></div></header>
+          <div class="update-body"><h2>Mac의 dot이 회의를 따라가며 기록과 후속 작업 정리</h2><dl class="details">
+            <div><dt>발표일</dt><dd>2026-12-22</dd></div><div><dt>주요 변경</dt><dd>참석자 모두의 동의를 얻으면 dot이 컴퓨터에서 나오는 소리로 회의를 듣고 내용을 전사합니다. 회의 중 dot에게 비공개 질문을 하거나 약속한 후속 작업의 초안을 제안받을 수 있습니다. 녹음을 끝내면 회의 요약과 할 일 목록이 ChatGPT Space에 저장됩니다.</dd></div>
+            <div><dt>사용자 영향</dt><dd>대상 Business·Enterprise 사용자에게 Mac 데스크톱 앱에서 전 세계 순차 제공됩니다. Enterprise는 작업 공간 관리자가 먼저 기능을 켜야 합니다. dot은 회의 참가자로 입장하지 않으며 사용 전에 참석자 동의가 필요합니다.</dd></div>
+          </dl><p class="sources"><span>공식 출처</span><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" target="_blank" rel="noopener noreferrer">ChatGPT 릴리스 노트</a></p><section class="user-summary" aria-label="사용자를 위한 변경 요약"><strong>한눈에 보기</strong><p>대상 Mac 사용자는 dot에게 회의 내용을 기록하고 요약·할 일로 정리하게 할 수 있습니다.</p></section></div>
+        </article>
+
+        <article class="update" data-product="chatgpt">
           <header class="update-header"><time datetime="2026-12-18">2026-12-18</time><div class="badges"><span class="priority feature">음성·화면 공유</span><span class="tag chatgpt">ChatGPT</span></div></header>
           <div class="update-body"><h2>ChatGPT Voice에 Live 1.2와 모바일 영상·화면 공유 확대</h2><dl class="details">
             <div><dt>발표일</dt><dd>2026-12-18</dd></div><div><dt>주요 변경</dt><dd>Live 1.2 음성 대화가 순차 도입됩니다. Free·Go는 웹·데스크톱·모바일에서 음성 대화를, Plus·Pro는 Work에서도 Live 1.2 음성을 사용할 수 있습니다. Plus·Pro는 iOS·Android 앱에서 대화 중 카메라 영상이나 화면을 공유할 수 있고, 대상 요금제에 새 목소리 15종도 추가됩니다.</dd></div>
